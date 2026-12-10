@@ -12,9 +12,9 @@ I turn messy data into decisions people can act on. This repository is the front
 
 | # | Project | Question it answers | Headline result | Tools |
 |---|---------|--------------------|-----------------|-------|
-| 1 | [**Margin Leakage Analysis**](https://github.com/Kess1Gflex/b2b-saas-margin-leakage-analysis) | Why is net margin lower than the cost structure suggests (69.3%), and how do we recover it? | Junior reps discount 28.1% vs ~9% for other tiers. A Junior-only 15% cap models **+$813K over 18 months (~+$542K annualised)**. | Excel, Google Sheets |
+| 1 | [**Margin Leakage Analysis**](https://github.com/Kess1Gflex/b2b-saas-margin-leakage-analysis) | Why is net margin lower than the cost structure suggests (69.3%), and how do we recover it? | Junior reps discount 28.1% vs about 9% for other tiers. A Junior-only 15% cap models **+$813K over 18 months (about +$542K annualised)**. | Excel, Google Sheets |
 | 2 | [**A/B Test: Progress Bar for AI Video Exports**](https://github.com/Kess1Gflex/ab-test-video-export-progress-bar) | Does a progress bar help more users finish exporting? | Completion rose **68.2% → 72.6%** (+4.4 pts). Ship it, then monitor render times. | Python, pandas, SciPy, statsmodels |
-| 3 | [**Checkout Funnel Leakage & Incident RCA**](https://github.com/Kess1Gflex/ecommerce-funnel-incident-rca) | Why did mobile checkout conversion collapse after a release? | Mobile conversion fell **29.34% → 1.08%**, traced to Apple Pay token failures on iOS 18.1 (~$52.2K lost GMV). | BigQuery, GoogleSQL, Python |
+| 3 | [**Checkout Funnel Leakage & Incident RCA**](https://github.com/Kess1Gflex/ecommerce-funnel-incident-rca) | Why did mobile checkout conversion collapse after a release? | Mobile conversion fell **29.34% → 1.08%**, traced to Apple Pay token failures on iOS 18.1 (about $52.2K lost GMV). | BigQuery, GoogleSQL, Python |
 
 ---
 
